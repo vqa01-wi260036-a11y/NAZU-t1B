@@ -1,0 +1,80 @@
+@charset "utf-8";
+body {
+  color: #474747;
+}
+
+img {
+  vertical-align: middle;
+  /* 画像の下に謎の余白を作らないため */
+}
+section {
+  margin-bottom: 200px;
+  padding: 4%;
+}
+h2 {
+  margin-bottom: 12px;
+}
+span {
+  color: #f68b61;
+}
+.flex_conts02 ul {
+  padding-left: 0;
+  list-style-type: none;
+}
+
+/* ボックスの方 */
+
+.flex_conts {
+  max-width: 600px;
+  height: 400px;
+  background-color: beige;
+}
+
+.item01 {
+  background-color: aquamarine;
+  height: 150px;
+}
+.item02 {
+  background-color: gold;
+  height: 70px;
+}
+.item03 {
+  background-color: hotpink;
+  height: 100px;
+}
+.flex {
+  display: flex;
+}
+/* 画像の方 */
+.flex-direction{
+  display:flex;
+  flex-direction: column-reverse;
+}
+.justify-content{
+  display:flex;
+  justify-content: space-around;
+}
+.align-items{
+display-flex;
+align-items: center;
+justify-content: center;
+}
+
+.flex-wrap div{
+width: 100px;
+}
+.flex-wrap{
+  display: flex;
+  flex-wrap: wrap-reverse;
+}
+.flex_conts02 ul{
+  display: flex;
+  flex-wrap: wrap;
+}
+img{
+  max-width: 100%;
+}
+.flex_conts02 {
+  max-width: 600px;
+  background-color: beige;
+}
